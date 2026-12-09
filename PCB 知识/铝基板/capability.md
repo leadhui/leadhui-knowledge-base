@@ -12,10 +12,11 @@ related_to:
   - "[[铝基板制造流程]]"
   - "[[铝基板材料与结构]]"
 ---
-
 # 铝基板工艺能力
 
 铝基板（Metal Core PCB / MCPCB）的常规可制造参数。数值为行业主流水平，用于快速判断订单是否落在常规能力内。
+
+[LEADHUI PCB Company Catalog.pdf](attachments/1796788491965-LEADHUI_PCB_Company_Catalog.pdf)
 
 ## 一、结构决定的能力边界
 
