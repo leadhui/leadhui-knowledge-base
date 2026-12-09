@@ -94,9 +94,3 @@ related_to:
 5. 剥离强度、可焊性
 6. 翘曲实测
 7. 符合的标准（IPC-A-600 Class 2 / IPC-6012 Class 2、UL、RoHS）
-
-## 主要来源
-
-- HilPCB 金属芯 PCB 验证项目（ASTM D5470、Hi-Pot、热循环）
-- IPC-A-600 / IPC-6012 金属芯板相关条款
-- 行业铝基板厂商品质控制资料

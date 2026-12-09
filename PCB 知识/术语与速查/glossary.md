@@ -128,8 +128,3 @@ related_to:
 | EQ | Engineering Query | 工程问询 |
 | FA | Failure Analysis | 失效分析 |
 | SPC | Statistical Process Control | 统计过程控制 |
-
-## 主要来源
-
-- IPC 标准术语定义
-- 行业公开技术资料整理
