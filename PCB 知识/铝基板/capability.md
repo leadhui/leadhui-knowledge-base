@@ -16,8 +16,6 @@ related_to:
 
 铝基板（Metal Core PCB / MCPCB）的常规可制造参数。数值为行业主流水平，用于快速判断订单是否落在常规能力内。
 
-[LEADHUI PCB Company Catalog.pdf](attachments/1796788491965-LEADHUI_PCB_Company_Catalog.pdf)
-
 ## 一、结构决定的能力边界
 
 铝基板是三层结构：铜箔线路层 + 导热绝缘介质层 + 铝基层。**能力瓶颈几乎全部在介质层**——它同时承担「电气绝缘」和「导热」两个方向相反的任务，厚度与导热系数互相牵制。
